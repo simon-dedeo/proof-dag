@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lean --help)",
+      "Bash(lean --stdin)",
+      "Bash(lean /Users/simon/Desktop/ZEPHYR/PROOF_DAG/ProofDagExtract.lean)",
+      "Bash(elan show:*)",
+      "Bash(elan toolchain:*)",
+      "Bash(lake env:*)",
+      "Bash(python3 -m json.tool)",
+      "Bash(python3 -c ':*)",
+      "Bash(ruby -e ':*)",
+      "Bash(dot -V)",
+      "Bash(pandoc --version)",
+      "Read(//Users/simon/Desktop/ZEPHYR/MATHEMATICAL_SURPRISE/analysis/**)",
+      "Bash(ls /Users/simon/Desktop/ZEPHYR/MATHEMATICAL_SURPRISE/analysis/.lake/build/lib/**/*.olean)"
+    ]
+  }
+}
